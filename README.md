@@ -1,6 +1,6 @@
 # play.normaapps.com
 
-The public page for Norma Games: one "Coming to Meta Quest" page. Static site on GitHub Pages, no build step, no tracking, no third-party requests.
+The public page for Rally for Serve (Norma Games): one "Coming to Meta Quest" page. Static site on GitHub Pages, no build step, no tracking, no third-party requests.
 
 **No playable game goes here**, in any version, demo or trial: this repository is public and so is everything in it.
 

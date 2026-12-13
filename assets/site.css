@@ -250,3 +250,6 @@ dialog.lb button { background: var(--ink); color: var(--paper); border: 1px soli
 .hero picture img { animation: none; }
 .hero-copy .inner { animation: none; }
 .hero .kicker b { font-size: 18px; color: var(--paper); }
+/* The game's own logo for the heading (2026-12-13); no Norma bar above it, so the picture takes the height. */
+.hero h1 .logo { width: clamp(270px, 38vw, 480px); height: auto; }
+@media (min-width: 641px) { .hero picture img { height: clamp(460px, calc(100svh - 110px), 940px); } }
